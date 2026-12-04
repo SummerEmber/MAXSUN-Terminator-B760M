@@ -14,8 +14,8 @@ macOS Version      Tahoe 26.7.3
 OpenCore Version   1.0.8
 ```
 ## Important Settings for config.plist
-1、`PlatformInfo` needs to be regenerated.  
-2、If using a 12th–14th generation CPU with a hybrid (P-core/E-core) architecture, be sure to enable `Kernel-Quirks-ProvideCurrentCpuInfo`; otherwise, do not enable it.
+1. New `PlatformInfo` needs to be regenerated.  
+2. If using a 12th–14th generation CPU with a hybrid (P-core/E-core) architecture, be sure to enable `Kernel-Quirks-ProvideCurrentCpuInfo`; otherwise, do not enable it.
 
 ## BIOS Settings
 ### Advanced
