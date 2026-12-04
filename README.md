@@ -33,7 +33,7 @@ Internal Graphics [Disabled]
 ```
 #### USB Configuration
 ```
-Legacy USB Support [Enabled]
+Legacy USB Support [Disabled]
 XHCI Hand-off [Enabled]
 ```
 #### PCI Express Configuration
