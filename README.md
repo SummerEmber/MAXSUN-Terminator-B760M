@@ -10,7 +10,7 @@ Wi-Fi              Intel AX203
 Storage            WD BLUE SN570 500GB
 Monitor            FHD 1920x1080
 BIOS Verison       H6.6G
-macOS Version      Tahoe 26.7.3
+macOS Version      Tahoe 26.7.4
 OpenCore Version   1.0.8
 ```
 ## Important Settings for config.plist
